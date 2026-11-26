@@ -1,0 +1,28 @@
+(defcfg
+  process-unmapped-keys yes
+)
+
+(defsrc
+  caps
+  a s d f g h j k l ;
+)
+
+(deflayer base
+  @cap
+  @ha @hs @hd @hf @hg @hh @hj @hk @hl @hsc
+)
+
+(defalias
+  cap (tap-hold-press 199 200 esc lctl)
+
+  ha  (tap-hold 200 200 a M-1)
+  hs  (tap-hold 200 200 s M-2)
+  hd  (tap-hold 200 200 d M-3)
+  hf  (tap-hold 200 200 f M-4)
+  hg  (tap-hold 200 200 g M-5)
+  hh  (tap-hold 200 200 h M-6)
+  hj  (tap-hold 200 200 j M-7)
+  hk  (tap-hold 200 200 k M-8)
+  hl  (tap-hold 200 200 l M-9)
+  hsc (tap-hold 200 200 ; M-0)
+)
